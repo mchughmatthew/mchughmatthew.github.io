@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-05",
+    "type": "coverage",
+    "title": "Pervasive Issues Threaten Progress on Nurse Work Environments",
+    "url": "https://www.newswise.com/articles/pervasive-issues-threaten-progress-on-nurse-work-environments",
+    "source": "Newswise",
+    "blurb": "Newswise distributes the AACN/Penn Nursing release on the 2025 AACN Healthy Work Environment National Survey of nearly 12,000 nurses, led by CHOPR's Amanda Bettencourt and Matthew McHugh."
+  },
+  {
+    "date": "2026-12-03",
+    "type": "release",
+    "title": "Pervasive Issues Threaten Progress on Nurse Work Environments",
+    "url": "https://www.nursing.upenn.edu/live/news/3984-pervasive-issues-threaten-progress-on-nurse-work",
+    "source": "American Journal of Critical Care",
+    "blurb": "The latest <a href=\"https://aacnjournals.org/ajcconline/article/doi/10.4037/ajcc2026390/33222/Healthy-Work-Environments-2025-A-National-Status\">AACN Healthy Work Environment National Survey</a> of nearly 12,000 nurses, led by Amanda Bettencourt and Matthew McHugh, finds intent to leave has halved since 2021 but burnout, workplace violence, and staffing gaps remain at alarming levels.",
+    "featured": true
+  },
+  {
     "date": "2026-10-30",
     "type": "coverage",
     "title": "Preventing emergency department bottlenecks",
@@ -138,8 +155,7 @@
     "title": "New research raises concerns over 'substitution by stealth' as global nursing shortfall grows",
     "url": "https://www.icn.ch/news/new-research-raises-concerns-over-substitution-stealth-global-nursing-shortfall-grows",
     "source": "International Council of Nurses",
-    "blurb": "ICN CEO Howard Catton joined nursing leaders and researchers at a CHOPR-hosted symposium on September 18 to discuss how better work environments improve recruitment, retention, and patient safety. ICN's coverage pairs the Penn evidence on skill mix with a new Lancet Public Health estimate of a 23.9 million global nurse and midwife shortfall.",
-    "featured": true
+    "blurb": "ICN CEO Howard Catton joined nursing leaders and researchers at a CHOPR-hosted symposium on September 18 to discuss how better work environments improve recruitment, retention, and patient safety. ICN's coverage pairs the Penn evidence on skill mix with a new Lancet Public Health estimate of a 23.9 million global nurse and midwife shortfall."
   },
   {
     "date": "2026-09-15",
